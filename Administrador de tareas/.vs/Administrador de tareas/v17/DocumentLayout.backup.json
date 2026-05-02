@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marte\\OneDrive\\Escritorio\\Recuperacion P3 Maria\\Administrador de tareas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2362AACB-CE70-43DF-800D-CFC5A8856E12}|Administrador de tareas\\Administrador de tareas.csproj|c:\\users\\marte\\onedrive\\escritorio\\recuperacion p3 maria\\administrador de tareas\\administrador de tareas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2362AACB-CE70-43DF-800D-CFC5A8856E12}|Administrador de tareas\\Administrador de tareas.csproj|solutionrelative:administrador de tareas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\marte\\OneDrive\\Escritorio\\Recuperacion P3 Maria\\Administrador de tareas\\Administrador de tareas\\Form1.cs",
+              "RelativeDocumentMoniker": "Administrador de tareas\\Form1.cs",
+              "ToolTip": "C:\\Users\\marte\\OneDrive\\Escritorio\\Recuperacion P3 Maria\\Administrador de tareas\\Administrador de tareas\\Form1.cs [Design]",
+              "RelativeToolTip": "Administrador de tareas\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T02:14:26.322Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
